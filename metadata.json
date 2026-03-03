@@ -1,0 +1,9 @@
+{
+  "name": "Tech Dome Academy",
+  "description": "A professional educational platform for IT and digital skills training with AI assistance and gamification.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}

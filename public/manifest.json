@@ -1,0 +1,21 @@
+{
+  "name": "Tech Dome Academy",
+  "short_name": "TechDome",
+  "description": "IT Institution providing computing and digital skills training.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#001F3F",
+  "theme_color": "#00FFFF",
+  "icons": [
+    {
+      "src": "https://picsum.photos/seed/techdome/192/192",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://picsum.photos/seed/techdome/512/512",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
